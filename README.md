@@ -2,7 +2,7 @@
 
 Landing page conceitual de uma clínica estética premium fictícia, criada como projeto de portfólio por [Thiago de Melo](https://thiago-devportfolio.vercel.app/). Marca, valores e depoimentos são fictícios.
 
-**Demonstração:** https://lumea-estetica.vercel.app/
+**Demonstração:** https://lumea-estetica-eight.vercel.app/
 
 ## Destaques
 
