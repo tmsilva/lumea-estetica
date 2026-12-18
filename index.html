@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<title>Lumea — Clínica Estética | Projeto conceitual de portfólio</title>
+<meta name="description" content="Landing page conceitual de clínica estética premium, com quiz de avaliação e agendamento pelo WhatsApp. Projeto de portfólio de Thiago de Melo.">
+<meta name="theme-color" content="#211a13">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Lumea — Clínica Estética | Projeto conceitual de portfólio">
+<meta property="og:description" content="Landing page conceitual de clínica estética premium, com quiz de avaliação e agendamento pelo WhatsApp. Projeto de portfólio de Thiago de Melo.">
+<meta property="og:image" content="https://lumea-estetica.vercel.app/assets/img-01-bb7b215ab716.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Lumea — Clínica Estética | Projeto conceitual de portfólio">
+<meta name="twitter:description" content="Landing page conceitual de clínica estética premium, com quiz de avaliação e agendamento pelo WhatsApp.">
+<meta name="twitter:image" content="https://lumea-estetica.vercel.app/assets/img-01-bb7b215ab716.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="#inicio" aria-label="Lumea — início"><b>LUMEA</b><span>Estética avançada</span></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="Abrir menu">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="Navegação principal">
+      <a href="#tratamentos">Tratamentos</a>
+      <a href="#quiz">Avaliação rápida</a>
+      <a href="#experiencia">Experiência</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#faq">Dúvidas</a>
+      <a class="btn" href="#agendar">Agendar avaliação</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="pill"><i></i> Avaliação personalizada · Plano sob medida</span>
+        <h1>Sua pele, na sua <em>melhor versão</em> — sem exageros.</h1>
+        <p class="lead">Tratamentos faciais e corporais com tecnologia, olhar clínico e resultado natural. Comece pela avaliação rápida e descubra o caminho ideal para o seu objetivo.</p>
+        <div class="hero-ctas">
+          <a class="btn" href="#quiz">Fazer avaliação rápida →</a>
+          <a class="btn ghost" href="#tratamentos">Ver tratamentos</a>
+        </div>
+        <div class="hero-points">
+          <div><b>1ª conversa</b><span>sem compromisso, para entender seu objetivo</span></div>
+          <div><b>Plano claro</b><span>etapas, prazos e investimento antes de começar</span></div>
+          <div><b>Naturalidade</b><span>realçar, nunca transformar quem você é</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <div class="arch"><img src="assets/img-01-bb7b215ab716.jpg" alt="Retrato de mulher com pele luminosa em fundo neutro, ilustrando o conceito de beleza natural da clínica"></div>
+        <div class="hero-card">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <b>Experiência acolhedora</b>
+          <span>Atendimento humanizado do primeiro contato ao pós-procedimento.</span>
+        </div>
+      </div>
+    </div>
+    <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+  </div>
+
+  <!-- TRATAMENTOS -->
+  <section id="tratamentos">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">Tratamentos</p>
+          <h2>Cuidado completo,<br>do rosto ao <em>contorno corporal</em></h2>
+        </div>
+        <div class="filters" role="group" aria-label="Filtrar tratamentos">
+          <button type="button" data-filter="todos" aria-pressed="true">Todos</button>
+          <button type="button" data-filter="facial" aria-pressed="false">Facial</button>
+          <button type="button" data-filter="corporal" aria-pressed="false">Corporal</button>
+          <button type="button" data-filter="tecnologia" aria-pressed="false">Tecnologia</button>
+        </div>
+      </div>
+      <div class="grid" id="treatGrid"></div>
+      <p class="disclaimer">Valores ilustrativos deste projeto conceitual. A indicação de qualquer tratamento depende de avaliação individual presencial.</p>
+    </div>
+  </section>
+
+  <!-- QUIZ -->
+  <section class="quiz-sec" id="quiz">
+    <div class="wrap quiz-grid">
+      <div>
+        <p class="eyebrow">Avaliação rápida</p>
+        <h2>Qual tratamento<br>combina com <em>você?</em></h2>
+        <p class="lead" style="margin:20px 0 32px">Responda 4 perguntas em menos de um minuto. Ao final, você recebe uma sugestão inicial e já pode montar sua mensagem de agendamento.</p>
+        <div class="quiz-media"><img src="assets/img-02-545b529a0a36.jpg" alt="Cliente relaxando durante tratamento facial em ambiente sofisticado da clínica"></div>
+      </div>
+      <div class="quiz-box" id="quizBox" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- EXPERIÊNCIA / SIMULAÇÃO -->
+  <section id="experiencia">
+    <div class="wrap compare-grid">
+      <div>
+        <div class="compare" id="compare">
+          <img class="before" src="assets/img-01-bb7b215ab716.jpg" alt="">
+          <div class="after-wrap" id="afterWrap"><img src="assets/img-01-bb7b215ab716.jpg" alt="Simulação visual ilustrativa de luminosidade da pele — arraste para comparar"></div>
+          <span class="lbl-before">Antes</span><span class="lbl-after">Depois</span>
+          <div class="divider" id="divider"></div><div class="handle" id="handle">⇔</div>
+          <input type="range" id="compareRange" min="0" max="100" value="55" aria-label="Arraste para comparar a simulação visual de antes e depois">
+        </div>
+        <p class="disclaimer"><strong>Simulação visual ilustrativa</strong> (efeito de luz e cor sobre a mesma foto). Não é foto de paciente nem promessa de resultado — cada pele responde de um jeito.</p>
+      </div>
+      <div>
+        <p class="eyebrow">A experiência Lumea</p>
+        <h2>Beleza com método,<br><em>sem pressa</em> e sem pressão</h2>
+        <div class="steps">
+          <div class="step"><b>01</b><div><h3>Escuta e avaliação</h3><p>Entendemos seu objetivo, seu histórico e o que você <em>não</em> quer. Nada é indicado sem essa conversa.</p></div></div>
+          <div class="step"><b>02</b><div><h3>Plano transparente</h3><p>Você recebe etapas, número de sessões, cuidados e investimento total — para decidir com calma.</p></div></div>
+          <div class="step"><b>03</b><div><h3>Procedimento e acompanhamento</h3><p>Sessões com hora marcada, orientações de pós-cuidado e retorno programado para acompanhar sua evolução.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section class="testi" id="depoimentos">
+    <div class="wrap">
+      <div style="text-align:center;margin-bottom:42px">
+        <p class="eyebrow" style="justify-content:center">Depoimentos</p>
+        <h2>Quem passou por aqui, <em>conta</em></h2>
+      </div>
+      <div class="testi-card">
+        <span class="stars" aria-label="Avaliação de cinco estrelas">★★★★★</span>
+        <blockquote id="testiText"></blockquote>
+        <div class="testi-who"><b id="testiName"></b><span id="testiMeta"></span></div>
+        <div class="testi-nav">
+          <button type="button" id="testiPrev" aria-label="Depoimento anterior">←</button>
+          <div class="dots" id="testiDots"></div>
+          <button type="button" id="testiNext" aria-label="Próximo depoimento">→</button>
+        </div>
+      </div>
+      <p class="example-note">Depoimentos fictícios, criados apenas para demonstrar o layout deste projeto de portfólio.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap faq-grid">
+      <div>
+        <p class="eyebrow">Dúvidas frequentes</p>
+        <h2>Antes de agendar,<br><em>tire suas dúvidas</em></h2>
+        <p class="lead" style="margin-top:20px">Não achou sua pergunta? Gere sua mensagem de exemplo no formulário de agendamento e veja como ela chegaria pronta para o WhatsApp.</p>
+        <img src="assets/img-03-1e1f449b945e.png" alt="Sala de atendimento clara e minimalista da clínica" style="border-radius:22px;margin-top:32px;box-shadow:var(--shadow)">
+      </div>
+      <div id="faqList"></div>
+    </div>
+  </section>
+
+  <!-- AGENDAR -->
+  <section class="booking" id="agendar">
+    <div class="wrap book-grid">
+      <div class="book-info">
+        <p class="eyebrow">Agendamento</p>
+        <h2>Pronta para dar<br>o <em>primeiro passo?</em></h2>
+        <p class="lead" style="margin-top:20px">Preencha ao lado e gere sua mensagem pronta para o WhatsApp — com tratamento, data e período já organizados. A equipe confirma o horário com você.</p>
+        <ul>
+          <li>Resposta em horário comercial, de segunda a sábado</li>
+          <li>Reagendamento sem custo com 24h de antecedência</li>
+          <li>Endereço e orientações enviados na confirmação</li>
+        </ul>
+        <img src="assets/img-04-0a9a6ad4f36d.jpg" alt="Profissional realizando tratamento facial em cliente" style="border-radius:22px">
+      </div>
+      <form id="bookForm" novalidate>
+        <h3>Montar mensagem de agendamento</h3>
+        <p>Leva menos de um minuto. Nenhum dado é enviado por esta página de demonstração.</p>
+        <div class="field">
+          <label class="flabel" for="fName">Seu nome *</label>
+          <input type="text" id="fName" autocomplete="name" placeholder="Ex.: Mariana Silva">
+          <p class="err" id="eName">Informe seu nome (mínimo 2 letras).</p>
+        </div>
+        <div class="field">
+          <label class="flabel" for="fPhone">Seu WhatsApp (com DDD) *</label>
+          <input type="tel" id="fPhone" autocomplete="tel" inputmode="tel" placeholder="(31) 99999-9999">
+          <p class="err" id="ePhone">Informe um número válido com DDD (10 ou 11 dígitos).</p>
+        </div>
+        <div class="field">
+          <label class="flabel" for="fTreat">Tratamento de interesse *</label>
+          <select id="fTreat"></select>
+          <p class="err" id="eTreat">Selecione um tratamento.</p>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label class="flabel" for="fDate">Data preferida *</label>
+            <input type="date" id="fDate">
+            <p class="err" id="eDate">Escolha uma data a partir de hoje.</p>
+          </div>
+          <div class="field">
+            <label class="flabel" for="fPeriod">Período *</label>
+            <select id="fPeriod">
+              <option value="">Selecione…</option>
+              <option>Manhã (8h–12h)</option>
+              <option>Tarde (13h–18h)</option>
+              <option>Noite (18h–20h)</option>
+            </select>
+            <p class="err" id="ePeriod">Selecione um período.</p>
+          </div>
+        </div>
+        <div class="field">
+          <label class="flabel" for="fNotes">Algo que devemos saber? (opcional)</label>
+          <textarea id="fNotes" placeholder="Ex.: tenho um evento em 3 semanas, pele sensível…"></textarea>
+        </div>
+        <label class="consent"><input type="checkbox" id="fConsent"> <span>Autorizo o contato da clínica pelo WhatsApp para confirmar meu agendamento. *</span></label>
+        <p class="err" id="eConsent">É preciso autorizar o contato para continuar.</p>
+        <button class="btn" type="submit" style="margin-top:14px">Gerar mensagem para o WhatsApp</button>
+        <div class="msg-preview" id="msgPreview">
+          <h4>Sua mensagem pronta</h4>
+          <pre id="msgText"></pre>
+          <button class="btn ghost" type="button" id="copyBtn" style="width:100%">Copiar mensagem</button>
+          <p class="disclaimer" style="margin-bottom:0">Demonstração: nenhum número real está conectado. Em um site publicado, este botão abriria o WhatsApp da clínica com a mensagem já preenchida.</p>
+        </div>
+        <div class="success" id="formSuccess" role="status"><span aria-hidden="true">✓</span><span>Mensagem gerada! Copie e envie pelo WhatsApp — ou, na versão publicada, ela abriria direto na conversa da clínica.</span></div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <a class="logo" href="#inicio"><b>LUMEA</b><span>Estética avançada</span></a>
+      <p style="margin-top:16px"><strong>Projeto conceitual de portfólio</strong> criado por Thiago de Melo (desenvolvimento e design). Marca, tratamentos, valores e depoimentos são fictícios e servem apenas como exemplo de landing page. Nenhum resultado estético é garantido.</p>
+    </div>
+    <nav class="foot-links" aria-label="Links do rodapé">
+      <a href="#tratamentos">Tratamentos</a>
+      <a href="#quiz">Avaliação rápida</a>
+      <a href="#faq">Dúvidas</a>
+      <a href="#agendar">Agendar</a>
+    </nav>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a class="btn ghost" href="#quiz">Avaliação rápida</a>
+  <a class="btn" href="#agendar">Agendar</a>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="script.js"></script>
+
+<script src="script-2.js"></script>
+</body>
+</html>
