@@ -34,8 +34,3 @@ Sirva a pasta com qualquer servidor estático, por exemplo:
 npx serve .
 ```
 
-## Publicar na Vercel
-
-1. Na Vercel, clique em **Add New → Project** e importe este repositório.
-2. Use **Framework Preset: Other** e nenhum comando de build.
-3. Clique em **Deploy**.
